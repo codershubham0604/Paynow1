@@ -1,0 +1,30 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <!-- Dark institutional background -->
+  <rect width="1200" height="630" fill="#0A1220"/>
+  
+  <!-- Subtle grid pattern -->
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(59, 130, 246, 0.1)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  
+  <!-- eclyraX Logo -->
+  <text x="600" y="280" font-family="Inter, system-ui, sans-serif" font-size="72" font-weight="700" fill="#FFFFFF" text-anchor="middle">
+    eclyr<tspan fill="#3B82F6">a</tspan><tspan fill="#3B82F6" font-weight="800">X</tspan>
+  </text>
+  
+  <!-- Tagline -->
+  <text x="600" y="340" font-family="Inter, system-ui, sans-serif" font-size="24" font-weight="400" fill="#94A3B8" text-anchor="middle">
+    Deterministic Financial State Infrastructure
+  </text>
+  
+  <!-- Subtitle -->
+  <text x="600" y="380" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="300" fill="#64748B" text-anchor="middle">
+    Policy-Enforced Execution | Institutional-Grade Control
+  </text>
+  
+  <!-- Bottom accent line -->
+  <line x1="400" y1="450" x2="800" y2="450" stroke="#3B82F6" stroke-width="2" opacity="0.6"/>
+</svg>
